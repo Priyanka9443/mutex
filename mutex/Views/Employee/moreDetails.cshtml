@@ -1,0 +1,42 @@
+﻿@model dataAccess.Models.Employee
+
+@{
+    ViewData["Title"] = "moreDetails";
+}
+
+<h1>moreDetails</h1>
+
+<div>
+    <h4>Employee</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Name)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Name)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.dept)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.dept)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.salary)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.salary)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.location)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.location)
+        </dd>
+    </dl>
+</div>
+<div>
+   
+    <a asp-action="show">Back to List</a>
+</div>

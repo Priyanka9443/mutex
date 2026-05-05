@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="dataAccess/dataAccess.csproj" />
+  <Project Path="mutex/mutex.csproj" />
+</Solution>
